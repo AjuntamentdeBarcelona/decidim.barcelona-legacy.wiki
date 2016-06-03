@@ -7,8 +7,8 @@ Resource: https://decidim.barcelona/api/proposals/:id.json
 
 ## Meetings
 
-https://decidim.barcelona/api/meetings.json?search=&page=2
-https://decidim.barcelona/api/meetings/:id.json
+Collection: https://decidim.barcelona/api/meetings.json?search=&page=2
+Resource: https://decidim.barcelona/api/meetings/:id.json
 
 ## Comments
 
